@@ -28,5 +28,11 @@ git commit -m " adicionando readme "
 git branch -M main 
 git push -u origin main
 
+PASSO A PASSO  DE COMO ATUALIZAR REPOSITÓRIO
+git add . 
+git branch -M main 
+git commit -m "readme com o nome atualizo"ex: terceiro, quarto...etc
+git push -u origin main
+
 
  
